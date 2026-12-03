@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mẫu Email Outbound Cá Nhân Hóa — Nhập khẩu Máy móc Minh Vân Logistics</title>
+</head>
+<body style="margin:0;padding:24px;background:#f4f8fa;font-family:Arial,Helvetica,sans-serif;color:#152645;">
+  <!--
+    HƯỚNG DẪN SỬ DỤNG CHO ZOHO MAIL / SMARTLEAD / MICROSOFT 365 / N8N:
+    - Biến cần điền: {{Contact_Name}}, {{Company_Name}}, {{Machine_Type}}, {{POL_Code}}, {{POD_Code}}, {{POL_Name}}, {{POD_Name}}, {{Base_Landing_URL}}
+    - Gợi ý Base_Landing_URL khi chạy thật: https://minhvanlogistics.com/bao-gia-may-moc/
+    - Tiêu đề gợi ý (A/B test):
+      A: Phương án vận chuyển & bóc tách VAT lô {{Machine_Type}} cho {{Company_Name}}
+      B: {{Contact_Name}} ơi, bảng dự toán 2 khối phí nhập {{Machine_Type}} ({{POL_Name}} → {{POD_Name}})
+    - Thiết kế tối giản gần plain-text để đạt tỷ lệ vào Inbox chính (Primary) cao nhất, tránh dính tab Quảng cáo/Spam.
+  -->
+  <div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #d6edf0;border-radius:14px;padding:26px 28px;line-height:1.65;font-size:14px;">
+    <p style="margin-top:0;">Chào anh/chị <strong>{{Contact_Name}}</strong>,</p>
+
+    <p>Em bên <strong>Minh Vân Logistics</strong> (chuyên nhập khẩu &amp; thông quan máy móc công nghiệp tuyến Trung Quốc → Việt Nam, thành viên VLA / FIATA / FMC NVOCC #031260).</p>
+
+    <p>Thấy <strong>{{Company_Name}}</strong> đang tìm hiểu / có kế hoạch nhập dòng <strong>{{Machine_Type}}</strong> tuyến <strong>{{POL_Name}} → {{POD_Name}}</strong>, em đã chuẩn bị sẵn trang tính nhanh để anh/chị xem trước <strong>3 phương án tách bạch 2 khối phí</strong> (Cước quốc tế 0% VAT &amp; Phí đầu đến VN 8% VAT — không cộng gộp phí ẩn):</p>
+
+    <p style="margin:18px 0;">
+      <a href="{{Base_Landing_URL}}?co={{Company_Name}}&name={{Contact_Name}}&pol={{POL_Code}}&pod={{POD_Code}}&item={{Machine_Type}}&utm_source=outbound_email&utm_medium=email&utm_campaign=may_moc_cn_vn"
+         style="display:inline-block;background:#0a8b99;color:#ffffff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;">
+        Xem 3 phương án dự toán cho {{Company_Name}} →
+      </a>
+    </p>
+
+    <p>Trong trang em đã mở sẵn 3 công cụ kiểm tra nhanh trước khi đặt cọc nhà cung cấp:</p>
+    <ul style="margin:6px 0 14px 18px;padding:0;">
+      <li>Tách riêng phần <strong>Minh Vân xuất hóa đơn</strong> và phần <strong>chi hộ thuế/phí cảng</strong> cho kế toán dễ duyệt.</li>
+      <li>Kiểm tra nhanh tuổi máy cũ theo <strong>QĐ 18/2019/QĐ-TTg</strong> &amp; tính CBM / quá khổ Flat Rack.</li>
+      <li>Hỗ trợ rà miễn phí mã HS Code, ưu đãi C/O Form E và bố trí xe nâng/cẩu hạ máy tận xưởng.</li>
+    </ul>
+
+    <p>Nếu anh/chị đã có sẵn <strong>Packing List hoặc Catalogue</strong>, chỉ cần reply trực tiếp email này (hoặc gửi Zalo <strong>0904 958 210</strong>) — đội Pricing Minh Vân sẽ gửi báo giá chốt có hạn giá trong vòng <strong>2 giờ làm việc</strong>.</p>
+
+    <p style="margin-bottom:0;">Trân trọng,</p>
+    <p style="margin-top:4px;">
+      <strong>{{Sender_Name}}</strong> · Tư vấn Giải pháp Vận tải Máy móc<br />
+      <strong>MINH VÂN LOGISTICS (MINH VAN ITL JSC)</strong> · MST: 0109694701<br />
+      Hotline/Zalo HN: 0904 958 210 · HCM: 0934 588 008 · minhvanlogistics.com
+    </p>
+
+    <hr style="border:none;border-top:1px solid #e6f2f4;margin:16px 0 10px;" />
+    <p style="font-size:11.5px;color:#64748b;margin:0;">
+      Nếu thời điểm này {{Company_Name}} chưa có nhu cầu nhập máy, anh/chị chỉ cần phản hồi "Chưa cần" để em không làm phiền thêm.
+    </p>
+  </div>
+</body>
+</html>
